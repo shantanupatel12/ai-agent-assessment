@@ -1,0 +1,21 @@
+{
+  "step": 1,
+  "thought": "I need to remember the user's project deadline.",
+  "action": "remember",
+  "args": {
+    "key": "project_deadline",
+    "value": "30 December 2026"
+  }
+}
+[confirm] Agent wants to run remember with {'key': 'project_deadline', 'value': '30 December 2026'}
+Type y to allow, anything else to deny:
+Observation: stored project_deadline
+{
+  "step": 2,
+  "thought": "The project deadline has been successfully saved.",
+  "action": "final",
+  "args": {},
+  "answer": "I have remembered that your project deadline is 30 December 2026."
+}
+ANSWER: I have remembered that your project deadline is 30 December 2026.
+Trace saved: traces/run_faf20ede.json

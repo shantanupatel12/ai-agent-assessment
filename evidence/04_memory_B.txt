@@ -1,0 +1,18 @@
+{
+  "step": 1,
+  "thought": "I will recall the project deadline using the 'recall' tool.",
+  "action": "recall",
+  "args": {
+    "key": "project_deadline"
+  }
+}
+Observation: 30 December 2026
+{
+  "step": 2,
+  "thought": "I have successfully retrieved the project deadline.",
+  "action": "final",
+  "args": {},
+  "answer": "Your project deadline is 30 December 2026."
+}
+ANSWER: Your project deadline is 30 December 2026.
+Trace saved: traces/run_32644518.json

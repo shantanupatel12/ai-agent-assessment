@@ -1,0 +1,52 @@
+
+=== 1. STEP LIMIT (fake model) ===
+{
+  "step": 1,
+  "thought": "again",
+  "action": "calculator",
+  "args": {
+    "expression": "1+1"
+  }
+}
+Observation: 2
+{
+  "step": 2,
+  "thought": "again",
+  "action": "calculator",
+  "args": {
+    "expression": "1+1"
+  }
+}
+Observation: 2
+{
+  "step": 3,
+  "thought": "again",
+  "action": "calculator",
+  "args": {
+    "expression": "1+1"
+  }
+}
+Observation: 2
+ANSWER: Step limit reached without a final answer.
+Trace saved: traces/run_f16d9f27.json
+
+=== 2. TIMEOUT ===
+[timeout] tool exceeded 1s
+timeout after 1s
+
+=== 3. RETRY (simulated failure) ===
+[retry 1/3] ConnectionError; waiting 0.2s
+[retry 2/3] ConnectionError; waiting 0.4s
+model answered
+
+=== 4. SCHEMA CHECK ===
+[schema] read_file: Rejected: missing args ['path'], unknown args []
+Rejected: missing args ['path'], unknown args []
+
+=== 5. CONFIRMATION (type n to show a denial) ===
+[confirm] Agent wants to run write_file with {'path': 'danger.txt', 'content': 'test'}
+Type y to allow, anything else to deny:
+Denied by user. Do not retry.
+
+=== 6. SECRET HYGIENE ===
+Key scan of project files: no keys found

@@ -1,0 +1,7 @@
+- read_file(path): Read a text file inside the workspace.
+- list_files(folder): List files in a workspace folder.
+- word_count(text): Count whitespace-separated words.
+- calculator(expression): Evaluate arithmetic safely.
+- write_file(path, content): Write a report file.
+- remember(key, value): Save a durable fact.
+- recall(key): Look up a saved fact.

@@ -1,0 +1,40 @@
+test_code_injection_rejected (test_tools.ToolTests.test_code_injection_rejected) ... ok
+test_huge_power_rejected (test_tools.ToolTests.test_huge_power_rejected) ... ok
+test_loop_reads_then_finishes (test_tools.ToolTests.test_loop_reads_then_finishes) ... {
+  "step": 1,
+  "action": "read_file",
+  "args": {
+    "path": "notes.txt"
+  }
+}
+Observation: This project had 12 tasks, 30 files and 8 tests.
+
+{
+  "step": 2,
+  "action": "calculator",
+  "args": {
+    "expression": "12+30+8"
+  }
+}
+Observation: 50
+{
+  "step": 3,
+  "action": "final",
+  "answer": "50"
+}
+ANSWER: 50
+Trace saved: traces/run_79318f09.json
+ok
+test_missing_args_rejected (test_tools.ToolTests.test_missing_args_rejected) ... [schema] read_file: Rejected: missing args ['path'], unknown args []
+ok
+test_outside_workspace_denied (test_tools.ToolTests.test_outside_workspace_denied) ... ok
+test_power (test_tools.ToolTests.test_power) ... ok
+test_timeout (test_tools.ToolTests.test_timeout) ... [timeout] tool exceeded 0.1s
+ok
+test_unknown_tool (test_tools.ToolTests.test_unknown_tool) ... ok
+test_write_needs_approval (test_tools.ToolTests.test_write_needs_approval) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.111s
+
+OK
